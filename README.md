@@ -1,0 +1,2 @@
+# streamlit-ocr-app
+INFINTE COMPUTER SOLUTIONS
